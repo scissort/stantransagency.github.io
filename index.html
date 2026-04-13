@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>专业翻译服务 | Professional Translation Services</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;padding:0;background:#f6f8fa}
+.container{max-width:900px;margin:30px auto;background:white;padding:30px;border-radius:8px;box-shadow:0 0 10px #00000010}
+.header{text-align:center;padding:20px 0;color:#222}
+h1{font-size:26px}
+h2{font-size:20px;color:#333}
+.section{margin:25px 0}
+ul{line-height:1.8}
+.contact{background:#f0f7ff;padding:15px;border-radius:6px}
+.lang{text-align:right}
+a{color:#0066cc;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="lang"><a href="#cn">中文</a> | <a href="#en">English</a></div>
+<div class="header">
+<h1>专业翻译服务</h1>
+<p>20年经验 · 正规注册翻译团队 · 多语种笔译/口译/本地化</p>
+</div>
+
+<div id="cn">
+<div class="section">
+<h2>关于我们</h2>
+<p>我们是中国注册正规翻译机构，拥有20年行业经验，长期服务国内外企业与个人。团队由专职译员、行业专家组成，覆盖法律、商务、技术、证件等多领域翻译。</p>
+</div>
+
+<div class="section">
+<h2>服务范围</h2>
+<ul>
+<li>商务文件、合同、报告翻译</li>
+<li>技术文档、产品手册翻译</li>
+<li>证件翻译（可配合盖章）</li>
+<li>网站与软件本地化</li>
+<li>中英互译、多语种互译</li>
+</ul>
+</div>
+
+<div class="section contact">
+<h2>联系方式</h2>
+<p>邮箱：your@email.com</p>
+<p>微信：YourWeChat</p>
+<p>期待合作，我们保持联系！</p>
+</div>
+</div>
+
+<div id="en" style="display:none">
+<div class="section">
+<h2>About Us</h2>
+<p>We are a registered translation company in China with 20 years of experience. We provide high-quality translation services for global clients.</p>
+</div>
+
+<div class="section">
+<h2>Services</h2>
+<ul>
+<li>Business & Legal Translation</li>
+<li>Technical & Document Translation</li>
+<li>Certified Translation for Official Documents</li>
+<li>Website & Software Localization</li>
+<li>Chinese-English & Multilingual Translation</li>
+</ul>
+</div>
+
+<div class="section contact">
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+<p>We look forward to cooperating with you. Let's keep in touch.</p>
+</div>
+</div>
+</div>
+
+<script>
+document.querySelectorAll('.lang a')[0].onclick=()=>{
+document.getElementById('cn').style.display='block';
+document.getElementById('en').style.display='none';}
+document.querySelectorAll('.lang a')[1].onclick=()=>{
+document.getElementById('cn').style.display='none';
+document.getElementById('en').style.display='block';}
+</script>
+</body>
+</html>
